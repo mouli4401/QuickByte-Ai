@@ -1,0 +1,7 @@
+{
+  "name": "QuickBite AI",
+  "description": "A high-end food delivery application featuring smart AI-powered meal recommendations, nutritional insights, and a seamless ordering experience.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
